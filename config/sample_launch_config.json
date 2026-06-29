@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this file and adjust paths for your deployment. Then pass these values to build_app() in HyperspectralApp.ipynb.",
+  "_usage": "display(build_app(project_root=config['project_root'], raw_browser_root=config['raw_browser_root']))",
+
+  "project_root": "./projects",
+  "_project_root_note": "Directory where project folders are created and saved. Created automatically if missing.",
+
+  "raw_browser_root": "./data",
+  "_raw_browser_root_note": "Root directory shown in the raw-file browser panel. Set to the parent folder of your hyperspectral dataset folders.",
+
+  "example_paths": {
+    "local_development": {
+      "project_root": "./projects",
+      "raw_browser_root": "./data"
+    },
+    "shared_server": {
+      "project_root": "/home/username/hsi-projects",
+      "raw_browser_root": "/mnt/nas/hyperspectral-data"
+    },
+    "hpc_cluster": {
+      "project_root": "/scratch/username/hsi-projects",
+      "raw_browser_root": "/groups/lab/data/hyperspectral"
+    }
+  }
+}

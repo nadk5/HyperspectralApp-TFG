@@ -1,0 +1,34 @@
+# hyperspectral data
+*.npy
+*.hdr
+*.img
+*.dat
+
+roi_projects/
+runs/
+data/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# hyperspectral data
+*.npy
+*.hdr
+*.img
+*.dat
+*.cube
+
+roi_projects/
+runs/
+data/
+
+# old notebooks
+code/previous notebooks/
+
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
